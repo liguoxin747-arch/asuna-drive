@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/login/login",
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/user/user",
+    "pages/search/search",
+    "pages/baike/search",
+    "pages/anime/banggumi",
+    "pages/moe/moes",
+    "pages/settings/settings",
+    "pages/favorites/anime",
+    "pages/favorites/art"
+
+    
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#000",
+    "selectedColor": "#6c5ce7",
+    "list": [{
+      "pagePath": "pages/index/index",
+      "text": "首页",
+      "iconPath": "pages/image/icon_ultxn9m0u8k/home.png",
+      "selectedIconPath": "pages/image/icon_1tiv9p90l3m/home.png"
+    },
+    {
+      "pagePath": "pages/search/search",
+      "text": "分类",
+      "iconPath": "pages/image/icon_ultxn9m0u8k/搜索.png",
+      "selectedIconPath": "pages/image/icon_1tiv9p90l3m/搜索(1).png"
+    },
+    {
+      "pagePath": "pages/user/user",
+      "text": "我的",
+      "iconPath": "pages/image/icon_ultxn9m0u8k/user.png",
+      "selectedIconPath": "pages/image/icon_1tiv9p90l3m/user.png"
+    }
+  ]
+    
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
